@@ -71,6 +71,7 @@ brew install scrcpy
 brew install screen
 brew install shfmt
 brew install stylua
+brew install swig
 brew install tesseract
 brew install tex-fmt
 brew install texlab
