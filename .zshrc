@@ -332,7 +332,6 @@ main_update() {
 
     printf "---> npm\n"
     npm install -g npm@latest
-    npx skills update
 
     if [[ $_SYSTEM = "android" ]]; then
         printf "---> PKG\n"
