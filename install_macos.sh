@@ -134,7 +134,3 @@ sudo fm license
 
 # Launch common script
 ./install_common.sh
-
-# Others
-# Install https://github.com/textext/textext/releases
-# python setup.py --pdflatex-executable=$(which lualatex) --skip-requirements-check
